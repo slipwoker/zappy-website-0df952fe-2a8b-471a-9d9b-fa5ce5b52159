@@ -1,0 +1,78 @@
+# בלון הקסם -BalloonMagic — Generative Engine Optimization Map
+
+> A cheerful and colorful balloon sales business run by two siblings, with a warm and festive personality. The brand radiates joy, playfulness, and celebration, featuring floating balloon aesthetics, pastel colors, and rounded fonts. The business operates through pop-up sales at events and locations, connecting with local customers who spot them in their area. The website needs to be fully self-contained and editable by non-technical users, with a built-in magic wand edit mode and a save-and-download feature for updates.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+גלו עולם קסום של בלונים צבעוניים לאירועים ומסיבות! בלון הקסם מביאים לכם שמחה מתנפחת עם דוכני מכירה קופצים שמגיעים אליכם. הצטרפו לחגיגה ותנו לצבע לעוף!
+
+### לוח זמנים מתחלף
+https://example.com/schedule
+רוצים לדעת איפה דוכן הבלונים הצבעוני שלנו נוחת השבוע? לוח הזמנים המתחלף חושף את כל המיקומים החגיגיים. בואו לפגוש אותנו ולהתמלא בשמחה מתנפחת!
+
+### רגעי בלונים
+https://example.com/moments
+צללו לגלריית רגעי הבלונים הכי שמחים שלנו! תמונות צבעוניות של חיוכים, הפתעות וחגיגות אווריריות שיזכירו לכם למה בלונים זה אושר טהור. בואו להתאהב מחדש!
+
+### צור קשר
+https://example.com/contact
+מחפשים בלונים שישדרגו כל חגיגה? צרו קשר עם בלון הקסם! אנחנו כאן כדי להקשיב, לייעץ ולהביא אליכם את הצבע והשמחה הכי גדולים. שלחו הודעה ותתחילו לחייך!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `phone` (tel)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About בלון הקסם -BalloonMagic
+A cheerful and colorful balloon sales business run by two siblings, with a warm and festive personality. The brand radiates joy, playfulness, and celebration, featuring floating balloon aesthetics, pastel colors, and rounded fonts. The business operates through pop-up sales at events and locations, connecting with local customers who spot them in their area. The website needs to be fully self-contained and editable by non-technical users, with a built-in magic wand edit mode and a save-and-download feature for updates.
+
+## Target Audience
+- אנשים המחפשים בלונים לאירועים באזורם
+- הורים לילדים קטנים
+- סתם אנשים ילדים שרוצים בלונים לקנות בלונים באזוררם
+
+## Industry
+Event & Party Supplies
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
